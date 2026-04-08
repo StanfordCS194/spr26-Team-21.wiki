@@ -6,33 +6,30 @@
 
 ## 🎵 Team Theme Music
 
-[![Theme Song](https://img.shields.io/badge/🎵%20Theme%20Song-Listen%20Here-brightgreen)](https://www.youtube.com/watch?v=YOUR_LINK_HERE)
-
-> *[Describe why you chose this song or what it means to the team]*
-
+[![Theme Song](https://img.shields.io/badge/%20Theme%20Song[WIP]-Listen%20on%20Spotify-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/YOUR_LINK_HERE)
 ---
 
 ## 📖 Project Synopsis
 
-[Insert a 2–4 sentence description of your project here. What problem does it solve? Who is it for? What makes it unique?]
+[WIP]
 
 ---
 
 ## 🖼️ Team Logo
 
-![Team Logo](./assets/logo.png)
-*Replace the above with your actual logo path or an image URL.*
+![WIP](./assets/logo.png)
 
 ---
 
-## 👥 Team Member Matrix
+## 👥 Team Members
 
-| Photo | Name | Role | Areas of Expertise | Gaps / Learning Areas |
-|-------|------|------|-------------------|----------------------|
-| ![Member 1](https://via.placeholder.com/80) | Member 1 | Role | Skill A, Skill B | Gap A |
-| ![Member 2](https://via.placeholder.com/80) | Member 2 | Role | Skill C, Skill D | Gap B |
-| ![Member 3](https://via.placeholder.com/80) | Member 3 | Role | Skill E, Skill F | Gap C |
-| ![Member 4](https://via.placeholder.com/80) | Member 4 | Role | Skill G, Skill H | Gap D |
+| | Marc Bernardino | WIP | WIP | WIP | WIP |
+|---|---|---|---|---|---|
+| **Photo** | ![Marc](https://pbs.twimg.com/profile_images/1951055061431492612/MsQ-FLwl_200x200.jpg) | ![WIP](https://via.placeholder.com/80) | ![WIP](https://via.placeholder.com/80) | ![WIP](https://via.placeholder.com/80) | ![WIP](https://via.placeholder.com/80) |
+| **Skills** | Infrastructure, Applied AI, Full-stack | WIP | WIP | WIP | WIP |
+| **Personal Traits** | Open to working on all frontiers | WIP | WIP | WIP | WIP |
+| **Desired Growth** | unsure... | WIP | WIP | WIP | WIP |
+| **Weaknesses** | Product Development/Lifecycle | WIP | WIP | WIP | WIP |
 
 ---
 
@@ -40,9 +37,8 @@
 
 | Channel | Link |
 |---------|------|
-| 💬 Slack | [#team-name-here](https://slack.com/YOUR_WORKSPACE) |
-| 📧 Email | [team@example.com](mailto:team@example.com) |
-| 🐙 GitHub | [Repository](https://github.com/YOUR_REPO) |
+| 💬 Slack | [#to-be-created](https://stanford.enterprise.slack.com/archives/C0AQGPPHSS0) |
+| 🐙 GitHub | [Repository](https://github.com/StanfordCS194/spr26-Team-21) |
 
 ---
 
