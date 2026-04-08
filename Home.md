@@ -46,8 +46,10 @@
 
 - [Home](./Home)
 - [Marc's Hello World](./Marc's-Hello-World)
-- [Meeting Notes](./Meeting-Notes)
-- [Resources](./Resources)
+- [WIP Hello World](./WIP-Hello-World)
+- [WIP Hello World](./WIP-Hello-World)
+- [WIP Hello World](./WIP-Hello-World)
+- [WIP Hello World](./WIP-Hello-World)
 
 ---
 
