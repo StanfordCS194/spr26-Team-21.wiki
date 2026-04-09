@@ -1,5 +1,5 @@
 - [Home](Home)
    - [Joel's Hello World](Joel's-Hello-World)
    - [Marc's Hello World](Marc's-Hello-World)
-   - [Mihajlo page](Mihajlo-page)
+   - [Mihajlo's Hello World](Mihajlo's Hello World)
    - [Shani's Hello World](Shani's-Hello-World)
