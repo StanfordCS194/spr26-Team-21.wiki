@@ -23,13 +23,13 @@
 
 ## 👥 Team Members
 
-| | Marc Bernardino | WIP | WIP | WIP | WIP |
+| | Marc Bernardino | WIP | Lea M. Hadzic | WIP | WIP |
 |---|---|---|---|---|---|
-| **Photo** | ![Marc](https://pbs.twimg.com/profile_images/1951055061431492612/MsQ-FLwl_200x200.jpg) | ![Shani](https://media.licdn.com/dms/image/v2/D5603AQFP-Xkh9Jt7cA/profile-displayphoto-shrink_800_800/B56ZReu4cGHoAc-/0/1736756136020?e=1777507200&v=beta&t=wKaBPiiIKxq1ehFO2FIP9LapcxcAdeWtiShNe3inN3U) | ![WIP](https://via.placeholder.com/80) | ![WIP](https://via.placeholder.com/80) | ![WIP](https://via.placeholder.com/80) |
-| **Skills** | Infrastructure, Applied AI, Full-stack | Full-stack, AI | WIP | WIP | WIP |
-| **Personal Traits** | Open to working on all frontiers | Always learning, love to work with other! | WIP | WIP | WIP |
-| **Desired Growth** | unsure... | Hope to learn how to build a product from 0 to 1 | WIP | WIP | WIP |
-| **Weaknesses** | Product Development/Lifecycle | Research | WIP | WIP | WIP |
+| **Photo** | ![Marc](https://pbs.twimg.com/profile_images/1951055061431492612/MsQ-FLwl_200x200.jpg) | ![Shani](https://media.licdn.com/dms/image/v2/D5603AQFP-Xkh9Jt7cA/profile-displayphoto-shrink_800_800/B56ZReu4cGHoAc-/0/1736756136020?e=1777507200&v=beta&t=wKaBPiiIKxq1ehFO2FIP9LapcxcAdeWtiShNe3inN3U) | ![Lea](https://github.com/user-attachments/assets/dd4f84b4-9fdb-4816-81e7-8ddd1d8584f9) | ![WIP](https://via.placeholder.com/80) | ![WIP](https://via.placeholder.com/80) |
+| **Skills** | Infrastructure, Applied AI, Full-stack | Full-stack, AI | AI Research, Product Design, Operations | WIP | WIP |
+| **Personal Traits** | Open to working on all frontiers | Always learning, love to work with other! | Collaborative, open-minded, and passionate | WIP | WIP |
+| **Desired Growth** | unsure... | Hope to learn how to build a product from 0 to 1 | Developing end-to-end | WIP | WIP |
+| **Weaknesses** | Product Development/Lifecycle | Research | Infra/ systems | WIP | WIP |
 
 ---
 
@@ -37,7 +37,7 @@
 
 | Channel | Link |
 |---------|------|
-| 💬 Slack | [#to-be-created](https://stanford.enterprise.slack.com/archives/C0AQGPPHSS0) |
+| 💬 Slack | [Team Channel](https://stanford.enterprise.slack.com/archives/C0AR1MRA5LP) |
 | 🐙 GitHub | [Repository](https://github.com/StanfordCS194/spr26-Team-21) |
 
 ---
@@ -47,7 +47,7 @@
 - [Home](./Home)
 - [Marc's Hello World](./Marc's-Hello-World)
 - [Shani's Hello World](./Shani's-Hello-World)
-- [WIP Hello World](./WIP-Hello-World)
+- [Lea's Hello World](./WIP-Hello-World)
 - [WIP Hello World](./WIP-Hello-World)
 - [WIP Hello World](./WIP-Hello-World)
 
