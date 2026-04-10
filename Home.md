@@ -12,7 +12,7 @@
 
 ## 📖 Project Synopsis
 
-[WIP]
+We're building AI-powered tools that bridge the gap between people and the systems that are supposed to serve them. As AI capabilities accelerate, we see opportunities across synthetic data generation, content authenticity, personalized web experiences, and automated security testing. Currently our project idea is yet to be honed out.
 
 ---
 
