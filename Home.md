@@ -6,7 +6,7 @@
 
 ## 🎵 Team Theme Music
 
-[![Theme Song](https://img.shields.io/badge/%20Theme%20Song%20%5BWIP%5D-Listen%20on%20Spotify-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/YOUR_LINK_HERE)
+[![Theme Song](https://img.shields.io/badge/%20Theme%20Song%20(I%20Ain't%20Worried%20by%20OneRepublic)-Listen%20on%20Spotify-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/track/4h9wh7iOZ0GGn8QVp4RAOB)
 
 ---
 
