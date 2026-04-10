@@ -18,7 +18,7 @@
 
 ## 🖼️ Team Logo
 
-![logo](https://ibb.co/spFjwq79)
+![logo](https://i.ibb.co/Y4t2khgB/unstructured-data-team-logo-1.png)
 
 ---
 
