@@ -6,7 +6,7 @@
 
 ## 🎵 Team Theme Music
 
-[![Theme Song](https://img.shields.io/badge/%20Theme%20Song (I Ain't Worried by OneRepublic)-Listen%20on%20Spotify-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/track/4h9wh7iOZ0GGn8QVp4RAOB?si=53f52d325a594c74)
+[![Theme Song](https://img.shields.io/badge/%20Theme%20Song[WIP]-Listen%20on%20Spotify-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/YOUR_LINK_HERE)
 ---
 
 ## 📖 Project Synopsis
