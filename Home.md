@@ -1,6 +1,6 @@
-# 🏠 [team name here] Wiki
+# 🏠 Unstructured Data Wiki
 
-> *Welcome to the official wiki for **[team name here]**!*
+> *Welcome to the official wiki for **Unstructured Data**!*
 
 ---
 
