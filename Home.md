@@ -18,7 +18,7 @@
 
 ## 🖼️ Team Logo
 
-![logo](https://ibb.co/4wPV9MMP)
+![logo](https://ibb.co/spFjwq79)
 
 ---
 
