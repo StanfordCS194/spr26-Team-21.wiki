@@ -18,7 +18,9 @@ We're building AI-powered tools that bridge the gap between people and the syste
 
 ## 💻 Course Deliverables
 
-[Initial PRD Document – April 13](https://docs.google.com/document/d/10ksZSEova8iM9ryQZkgpTpV2mQsBvos4LGMggQyXDc8/edit?usp=sharing)
+Hey Teaching Team! Listed below are our milestone submissions:
+
+- [Initial PRD Document](https://docs.google.com/document/d/10ksZSEova8iM9ryQZkgpTpV2mQsBvos4LGMggQyXDc8/edit?usp=sharing) – April 13
 
 --- 
 
