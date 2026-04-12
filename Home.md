@@ -1,4 +1,4 @@
-# 🏠 Unstructured Data Wiki
+# 👾 Unstructured Data Wiki
 
 > *Welcome to the official wiki for **Unstructured Data**!*
 
@@ -14,7 +14,13 @@
 
 We're building AI-powered tools that bridge the gap between people and the systems that are supposed to serve them. As AI capabilities accelerate, we see opportunities across synthetic data generation, content authenticity, personalized web experiences, and automated security testing. Currently our project idea is yet to be honed out.
 
----
+--- 
+
+## 💻 Course Deliverables
+
+[Initial PRD Document – April 13](https://docs.google.com/document/d/10ksZSEova8iM9ryQZkgpTpV2mQsBvos4LGMggQyXDc8/edit?usp=sharing)
+
+--- 
 
 ## 🖼️ Team Logo
 
@@ -39,12 +45,6 @@ We're building AI-powered tools that bridge the gap between people and the syste
 |---------|------|
 | 💬 Slack | [Team Channel](https://stanford.enterprise.slack.com/archives/C0AR1MRA5LP) |
 | 🐙 GitHub | [Repository](https://github.com/StanfordCS194/spr26-Team-21) |
-
---- 
-
-## 💻 Class Deliverables
-
-[Initial PRD Document – April 13](https://docs.google.com/document/d/10ksZSEova8iM9ryQZkgpTpV2mQsBvos4LGMggQyXDc8/edit?usp=sharing)
 
 ---
 
