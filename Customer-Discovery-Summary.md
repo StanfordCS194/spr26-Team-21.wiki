@@ -1,6 +1,3 @@
-## 🔍 Customer Discovery Summary
-_Team 21 – April 23rd_
-
 ### 1. Target Audience (ICP)
 
 The rationale for determining our target audience.
