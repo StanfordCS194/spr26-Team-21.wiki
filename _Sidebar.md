@@ -1,6 +1,3 @@
 - [Home](Home)
-   - [Joel's Hello World](Joel's-Hello-World)
-   - [Marc's Hello World](Marc's-Hello-World)
-   - [Mihajlo's Hello World](Mihajlo's-Hello-World)
-   - [Shani's Hello World](Shani's-Hello-World)
-   - [Lea's Hello World](Lea's-Hello-World)
+   - [Initial PRD Document](https://docs.google.com/document/d/10ksZSEova8iM9ryQZkgpTpV2mQsBvos4LGMggQyXDc8/edit?usp=sharing)
+   - [Customer Discovery Summary](Customer-Discovery-Summary)
