@@ -22,7 +22,7 @@ Hello TTeam! Listed below are our updates and submissions:
 
 - [Initial PRD Document](https://docs.google.com/document/d/10ksZSEova8iM9ryQZkgpTpV2mQsBvos4LGMggQyXDc8/edit?usp=sharing) – April 13
 - [Customer Discovery Summary](./Customer-Discovery-Summary) – April 23
-- [Demo Day 1](./Demo-Day-1) – April 29
+- [Demo Day 1](https://docs.google.com/presentation/d/1PPty0zEGYuQ16TiTrPmScSC50OQsv2fbHwofQ1u5s5g/edit?usp=sharing) – April 29
 
 --- 
 
