@@ -24,6 +24,8 @@ Hello TTeam! Listed below are our updates and submissions:
 - [Customer Discovery Summary](./Customer-Discovery-Summary) – April 23
 - [Demo Day 1](https://docs.google.com/presentation/d/1PPty0zEGYuQ16TiTrPmScSC50OQsv2fbHwofQ1u5s5g/edit?usp=sharing) – April 29
 - [Measuring for Success](./Measuring-for-Success) – May 5
+- [User Test Plan](./User-Test-Plan) – May 13
+- [Demo Day 2](tbd) – May 13
 
 --- 
 
