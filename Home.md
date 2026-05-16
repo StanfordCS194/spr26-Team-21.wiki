@@ -26,6 +26,7 @@ Hello TTeam! Listed below are our updates and submissions:
 - [Measuring for Success](./Measuring-for-Success) – May 5
 - [User Test Plan](./User-Test-Plan) – May 13
 - [Demo Day 2](https://raw.githubusercontent.com/StanfordCS194/spr26-Team-21/main/aperture_deck.pdf) – May 13
+- [Demo Day 2 Feedback](https://docs.google.com/document/d/1M8wlOnzrjla7Nfs76S1tDd1XXRAsX7r8pQn6ijn98XU/edit?usp=sharing) – May 13
 
 --- 
 
