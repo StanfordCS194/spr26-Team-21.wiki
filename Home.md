@@ -1,6 +1,6 @@
 # 👾 Unstructured Data Wiki
 
-> *Welcome to the official wiki for **Unstructured Data**!*
+> *Welcome to the official wiki for **Unstructured Data**, building **Aperture**.*
 
 ---
 
@@ -12,9 +12,60 @@
 
 ## 📖 Project Synopsis
 
-We're building AI-powered tools that bridge the gap between people and the systems that are supposed to serve them. As AI capabilities accelerate, we see opportunities across synthetic data generation, content authenticity, personalized web experiences, and automated security testing. Currently our project idea is yet to be honed out.
+**Aperture** is a synthetic data validation and generation platform for enterprise AI teams in healthcare, finance, and consulting. Users describe the dataset they need in natural language, ground it in their own real data, and get a synthetic dataset *plus* a validation report that explains whether the data is realistic, useful, and safe to use.
 
---- 
+After customer discovery, we narrowed the wedge: most existing synthetic-data tools focus only on *generating* rows. The real bottleneck users described is trust — *"how do I know whether this data helped or hurt my model?"* — so Aperture leads with a **generation + validation + trust layer**, positioned as augmentation rather than replacement.
+
+**Initial use cases:** fine-tuning datasets, evaluation/stress-test sets, edge-case augmentation, and prototype-to-first-real-data workflows.
+
+---
+
+## 🛠️ Current Build
+
+Built so far, end-to-end:
+
+**Generation**
+- Natural-language prompt → schema inference → preview → full dataset (CSV / JSONL / Parquet)
+- File-grounded synthesis via SDV `GaussianCopulaSynthesizer`; statistical sampler fallback when no grounding data
+- MongoDB connector with an LLM tool-use sourcing agent (streamed via SSE)
+- **Edge-case enforcement**: NL conditions like *"hba1c > 12 with 3+ comorbidities"* parsed into structured rules and guaranteed to hit user-requested coverage in the output
+
+**Validation Pillar**
+- Realism / diversity / safety scoring with column-level fidelity
+- Tail-preservation checks at p90/p95/p99
+- PII regex scan (email, phone, SSN)
+- Duplicate-row + low-diversity column detection
+- Domain rule packs (insurance, clinical) — detect violations, repair, re-check
+- LLM semantic auditor (heuristic stub, with a swap hook for Claude Haiku)
+
+**Downstream Utility**
+- TRTR / TSTR / TR+STR evaluation against a real held-out test set with AUC, F1, recall, and augmentation lift
+
+**Experiment Diagnostics**
+- Confusion matrices for all three training regimes
+- Per-feature ablation (permutation importance) on the augmented model
+- Row-level misclassification overlap (where synthetic helps vs hurts)
+- Observation-style findings and templated next-iteration recommendations
+
+**Stakeholder Trust Report**
+- Printable HTML report at `/api/report/{session_id}` — verdict, "suitable for / not suitable for," risks, recommended next steps, and full provenance
+- Cmd+P → PDF for sharing with non-technical stakeholders
+- JSON manifest at `/api/manifest/{session_id}` for programmatic provenance
+
+---
+
+## ⚙️ Tech Stack
+
+| Layer | Tech |
+|---|---|
+| Frontend | React 18 · TypeScript · Vite |
+| Backend | FastAPI · Python 3.11–3.13 · Poetry |
+| Synthesis | SDV `GaussianCopulaSynthesizer` · NumPy statistical sampler |
+| ML utility | XGBoost · scikit-learn |
+| NL planning | Anthropic Claude (Sonnet 4.6) with deterministic keyword fallback |
+| Data sources | File upload (CSV / XLSX / Parquet) · MongoDB |
+
+---
 
 ## 💻 Course Deliverables
 
@@ -32,9 +83,9 @@ Upcoming:
 
 - Software Fair Program Blurb – June 5
 - Promo Video – June 9
-- Final Documentation - June 10
+- Final Documentation – June 10
 
---- 
+---
 
 ## 🖼️ Team Logo
 
@@ -51,6 +102,7 @@ Upcoming:
 | **Personal Traits** | Open to working on all frontiers | Always learning, love to work with other! | Collaborative, open-minded, and passionate | Empathetic, energetic, proactive | Passionate, collaborative|
 | **Desired Growth** | unsure... | Hope to learn how to build a product from 0 to 1 | Developing end-to-end | unsure | end-to-end project |
 | **Weaknesses** | Product Development/Lifecycle | Research | Infra/ systems | Sleep deprived | Software |
+
 ---
 
 ## 💬 Team Communication
@@ -73,4 +125,4 @@ Upcoming:
 
 ---
 
-*Last updated: April 2026*
+*Last updated: May 2026*
