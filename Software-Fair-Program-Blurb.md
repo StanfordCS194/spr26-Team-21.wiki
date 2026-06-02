@@ -1,11 +1,11 @@
 **Team Name**
-> Response
+> Unstructured Data
 
 **Please provide a brief description of your project as you wish it to appear in the Software Fair Program Guide. Please use 1000 or fewer characters.**
-> Response
+> Aperture is a synthetic data validation and generation platform for enterprise AI teams. Our flagship use case is auto insurance fraud detection: real fraud is rare (often <2% of claims), so models trained on raw data miss it. Aperture lets ML engineers describe the rare patterns they need ("5% of claims with staged-accident indicators"), generates a synthetic dataset grounded in real claims data, and validates whether the result will actually improve the model. Where other tools generate rows, Aperture leads with trust. Every dataset ships with a printable Trust Report covering distributional fidelity, edge-case coverage, domain rule compliance (CAIF tier-1 fraud indicators), PII safety, and downstream model utility — measured by training classifiers on real, synthetic, and combined data against a real held-out test set. Experiment diagnostics surface which features the model relies on, where synthetic data helps, and where it hurts. Auditable synthetic data, defensible to ML engineers and stakeholders alike.
 
 **Names of individuals on the team**
-> Response
+> Marc Bernardino, Shani Su, Lea Hadzic, Joel Sinchi, Mihajlo Stojkovic
 
 **Please check any genres to which you believe your project belongs.**
 * [ ] Automotive
@@ -13,15 +13,19 @@
 * [ ] Business/Office
 * [ ] Commerce
 * [ ] Education
-* [ ] Finance
+* [x] Finance
 * [ ] Games
 * [ ] Healthcare
 * [ ] Productivity
-* [ ] Research
+* [x] Research
 * [ ] Security
 * [ ] Social Media
 * [ ] XR
 
 **Is your project AI-related?**
-* [ ] Yes
+* [x] Yes
 * [ ] No
+
+---
+
+🔗 [Submission form](https://docs.google.com/forms/d/e/1FAIpQLSdDLB5gS3BJ8CACpRQ4TA-b8Wml60yiJ0M_dcG_kaVzy23lSA/viewform)
