@@ -82,7 +82,7 @@ Hello TTeam! Listed below are our updates and submissions:
 Upcoming:
 
 - [Software Fair Program Blurb](./Software-Fair-Program-Blurb) – June 5
-- Promo Video – June 9
+- [Promo Video](./Promo-Video) – June 9
 - [Software Fair Updates](./Software-Fair) – June 10
 - Final Documentation – June 10
 
