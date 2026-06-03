@@ -1,3 +1,7 @@
+🔗 [Submission form](https://docs.google.com/forms/d/e/1FAIpQLSdDLB5gS3BJ8CACpRQ4TA-b8Wml60yiJ0M_dcG_kaVzy23lSA/viewform)
+
+***
+
 **Team Name**
 > Unstructured Data
 
@@ -26,7 +30,3 @@
 **Is your project AI-related?**
 * [x] Yes
 * [ ] No
-
----
-
-🔗 [Submission form](https://docs.google.com/forms/d/e/1FAIpQLSdDLB5gS3BJ8CACpRQ4TA-b8Wml60yiJ0M_dcG_kaVzy23lSA/viewform)
