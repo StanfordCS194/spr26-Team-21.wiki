@@ -83,6 +83,7 @@ Upcoming:
 
 - [Software Fair Program Blurb](./Software-Fair-Program-Blurb) – June 5
 - Promo Video – June 5
+- [Software Fair Updates](./Software-Fair) – June 10
 - Final Documentation – June 10
 
 ---
