@@ -21,6 +21,7 @@
 * [ ] Security
 * [ ] Social Media
 * [ ] XR
+* [x] Other: Insurance
 
 **Is your project AI-related?**
 * [x] Yes
