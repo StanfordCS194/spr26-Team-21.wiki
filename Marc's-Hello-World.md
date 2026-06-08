@@ -1,1 +1,0 @@
-Marc's fictitious page for the upcoming CS194 assignment!
