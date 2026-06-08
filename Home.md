@@ -12,45 +12,85 @@
 
 ## 📖 Project Synopsis
 
-**Aperture** is a synthetic data validation and generation platform for enterprise AI teams in healthcare, finance, and consulting. Users describe the dataset they need in natural language, ground it in their own real data, and get a synthetic dataset *plus* a validation report that explains whether the data is realistic, useful, and safe to use.
+**Aperture** is a synthetic data validation and generation platform for enterprise AI teams in healthcare, finance, and consulting — first wedge: **auto insurance fraud detection**. Users describe the dataset they need in natural language, ground it in their own real data, and receive both a synthetic dataset *and* a stakeholder-ready Trust Report covering five evaluation pillars.
 
 After customer discovery, we narrowed the wedge: most existing synthetic-data tools focus only on *generating* rows. The real bottleneck users described is trust — *"how do I know whether this data helped or hurt my model?"* — so Aperture leads with a **generation + validation + trust layer**, positioned as augmentation rather than replacement.
 
+**Five-pillar evaluation:** Fidelity · Utility · Privacy · Detection · Domain compliance.
+
 **Initial use cases:** fine-tuning datasets, evaluation/stress-test sets, edge-case augmentation, and prototype-to-first-real-data workflows.
+
+> **We are not replacing real data — we are filling the gaps.**
 
 ---
 
 ## 🛠️ Current Build
 
-Built so far, end-to-end:
+Built, end-to-end:
 
 **Generation**
 - Natural-language prompt → schema inference → preview → full dataset (CSV / JSONL / Parquet)
 - File-grounded synthesis via SDV `GaussianCopulaSynthesizer`; statistical sampler fallback when no grounding data
 - MongoDB connector with an LLM tool-use sourcing agent (streamed via SSE)
+- Amazon S3 source adapter (CSV / Parquet / JSON / JSONL / Excel, capped at 250 MB per object)
+- TabDDPM (tabular diffusion) integration via a HuggingFace-hosted checkpoint
 - **Edge-case enforcement**: NL conditions like *"hba1c > 12 with 3+ comorbidities"* parsed into structured rules and guaranteed to hit user-requested coverage in the output
 
-**Validation Pillar**
+**Edge-Case Discovery**
+- Statistical sparsity detectors over `source_stats` — sparse categorical, tail outliers, class imbalance, rare two-column conjunctions
+- Claude domain-enrichment layer that proposes additional patterns statistical detectors can't see (regulatory edge cases, business-critical rare scenarios)
+- Workspace chip-strip UI — ranked suggestions with severity badges, "Why?" rationales, and one-click approval that flows into the existing enforcer
+- Trust Report section showing accepted vs. suggested-but-not-enforced patterns
+
+**Fidelity Pillar**
 - Realism / diversity / safety scoring with column-level fidelity
 - Tail-preservation checks at p90/p95/p99
-- PII regex scan (email, phone, SSN)
+- Kolmogorov-Smirnov per-column drift, Jensen-Shannon divergence, correlation drift, mutual-information relationships
 - Duplicate-row + low-diversity column detection
-- Domain rule packs (insurance, clinical) — detect violations, repair, re-check
+- PII regex scan (email, phone, SSN)
+- Domain rule packs (insurance, clinical, fraud_oracle) — detect violations, repair, re-check
 - LLM semantic auditor (heuristic stub, with a swap hook for Claude Haiku)
 
-**Downstream Utility**
+**Utility Pillar**
 - TRTR / TSTR / TR+STR evaluation against a real held-out test set with AUC, F1, recall, and augmentation lift
+
+**Privacy Pillar** *(new)*
+- DCR (Distance to Closest Record) with exact-match and near-duplicate counts
+- NNDR (Nearest Neighbor Distance Ratio)
+- Baseline-DCR protection score — calibrated against a random-data baseline (SDMetrics-style)
+- **MIA (Membership Inference Attack)** — the gold-standard privacy test. ROC-AUC + TPR @ 1% FPR
+- k-anonymity scoring with quasi-identifier detection
+
+**Detection Pillar** *(new)*
+- Indistinguishability evaluation via XGBoost (non-linear) + Logistic Regression (linear) discriminators
+- Expected Calibration Error per discriminator
+- Cross-model agreement narrative — flags non-linear leakage when XGBoost separates but LR can't
 
 **Experiment Diagnostics**
 - Confusion matrices for all three training regimes
 - Per-feature ablation (permutation importance) on the augmented model
 - Row-level misclassification overlap (where synthetic helps vs hurts)
 - Observation-style findings and templated next-iteration recommendations
+- Live workspace panel + Trust Report section
 
 **Stakeholder Trust Report**
 - Printable HTML report at `/api/report/{session_id}` — verdict, "suitable for / not suitable for," risks, recommended next steps, and full provenance
+- Sections for all five pillars + edge-case discovery + edge-case enforcement
 - Cmd+P → PDF for sharing with non-technical stakeholders
 - JSON manifest at `/api/manifest/{session_id}` for programmatic provenance
+
+**Workspace UI**
+- Live panels for ValidationReport, DiagnosticsPanel, PrivacyPanel, DetectionPanel, EdgeCaseSuggestions
+- Trust Report button next to Download
+- Schema inference progress, agent trace, grounding strategy, preview table
+
+---
+
+## 🔬 Research Infrastructure
+
+- **Trust Benchmark harness** (`experimental/bench/`) — runs every pillar across GaussianCopula / CTGAN / TVAE on `pima_diabetes` + `fraud_oracle`. Produces CSV results + figures for the deck.
+- **TabDDPM application gap** (`experimental/tabddpm/`) — first known application of TabDDPM to insurance fraud, per the literature survey at `notes/insurance_genmodels_lit_review.md`.
+- **Constraint-extraction prototype** (`experimental/constraint_extraction.py`) — Claude-driven domain rule discovery from column lists, with real-data compliance and synthetic-violation measurement.
 
 ---
 
@@ -59,11 +99,13 @@ Built so far, end-to-end:
 | Layer | Tech |
 |---|---|
 | Frontend | React 18 · TypeScript · Vite |
-| Backend | FastAPI · Python 3.11–3.13 · Poetry |
-| Synthesis | SDV `GaussianCopulaSynthesizer` · NumPy statistical sampler |
-| ML utility | XGBoost · scikit-learn |
+| Backend | FastAPI · Python 3.11–3.13 · Poetry · Docker |
+| Synthesis | SDV `GaussianCopulaSynthesizer` · CTGAN · TVAE · TabDDPM · NumPy statistical sampler |
+| ML utility & detection | XGBoost · scikit-learn (LogisticRegression, train_test_split) |
+| Privacy | NumPy distance computation · scikit-learn (membership-inference attack) |
 | NL planning | Anthropic Claude (Sonnet 4.6) with deterministic keyword fallback |
-| Data sources | File upload (CSV / XLSX / Parquet) · MongoDB |
+| Data sources | File upload (CSV / XLSX / Parquet) · MongoDB · Amazon S3 |
+| Model registry | HuggingFace Hub (TabDDPM weights) |
 
 ---
 
@@ -114,16 +156,4 @@ Upcoming:
 | 🐙 GitHub | [Repository](https://github.com/StanfordCS194/spr26-Team-21) |
 
 ---
-
-## 📚 Wiki Pages
-
-- [Home](./Home)
-   - [Marc's Hello World](./Marc's-Hello-World)
-   - [Shani's Hello World](./Shani's-Hello-World)
-   - [Lea's Hello World](./Lea's-Hello-World)
-   - [Mihajlo's Hello World](./Mihajlo's-Hello-World)
-   - [Joel's Hello World](./Joel's-Hello-World)
-
----
-
-*Last updated: May 2026*
+*Last updated: June 2026*
