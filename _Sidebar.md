@@ -1,2 +1,15 @@
 - [Home](Home)
+   - [Project Synopsis](https://github.com/StanfordCS194/spr26-Team-21/wiki#-project-synopsis)
+   - [Current Build](https://github.com/StanfordCS194/spr26-Team-21/wiki#%EF%B8%8F-current-build)
+   - [Tech Stack](https://github.com/StanfordCS194/spr26-Team-21/wiki#%EF%B8%8F-tech-stack)
    - [Course Deliverables](https://github.com/StanfordCS194/spr26-Team-21/wiki#-course-deliverables)
+   - [Team Members](https://github.com/StanfordCS194/spr26-Team-21/wiki#-team-members)
+- **Discovery & planning**
+   - [Customer Discovery Summary](Customer-Discovery-Summary)
+   - [Measuring for Success](Measuring-for-Success)
+   - [User Test Plan](User-Test-Plan)
+- **Software Fair**
+   - [Software Fair Program Blurb](Software-Fair-Program-Blurb)
+   - [Promo Video](Promo-Video)
+   - [Software Fair](Software-Fair)
+- [Final Documentation](Final-Documentation)
