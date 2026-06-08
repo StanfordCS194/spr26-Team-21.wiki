@@ -12,4 +12,4 @@
    - [Software Fair Program Blurb](Software-Fair-Program-Blurb)
    - [Promo Video](Promo-Video)
    - [Software Fair](Software-Fair)
-- [Final Documentation](Final-Documentation)
+- ⭐️ [Final Documentation](Final-Documentation)
