@@ -122,9 +122,6 @@ Hello TTeam! Listed below are our updates and submissions:
 - [Demo Day 2 Feedback](https://docs.google.com/document/d/1M8wlOnzrjla7Nfs76S1tDd1XXRAsX7r8pQn6ijn98XU/edit?usp=sharing) – May 13
 - [Software Fair Program Blurb](./Software-Fair-Program-Blurb) – June 5
 - [Promo Video](./Promo-Video) – June 9
-
-Upcoming:
-
 - [Software Fair Updates](./Software-Fair) – June 10
 - [Final Documentation](./Final-Documentation) – June 10
 
